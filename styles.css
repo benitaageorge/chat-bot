@@ -1,7 +1,25 @@
 body {
-    text-align: center;
+    text-align: left;
+    background-color: rgb(236, 214, 217);
+    margin-top: 5vw;
+    margin-left: 10vw;
+    margin-right: 10vw;
 }
-
+h2{
+    color: green;
+    font-style:italic;
+}
 footer {
+    font-style:italic;
+    color:rgb(6, 109, 6);
     margin-top: 40vw;
+}
+button{
+    color: rgb(13, 107, 9);
+    background-color: rgb(164, 209, 164);
+    border-radius:1ch;
+}
+input{
+    background-color: rgb(176, 241, 176);
+    border-radius: 1ch;
 }
